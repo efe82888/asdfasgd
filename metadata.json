@@ -1,0 +1,10 @@
+{
+  "name": "Remix Akıllı Tahta Ders Asistanı",
+  "description": "Okullardaki etkileşimli akıllı tahtalar için dokunmatik dostu 2D fen simülasyonları, LGS soru motoru, PDF özetleyici ve kablosuz telefon köprüsü prototipi.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
